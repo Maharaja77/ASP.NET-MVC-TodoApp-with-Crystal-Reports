@@ -1,0 +1,16 @@
+﻿<h2>Todo Report</h2>
+
+<select id="status">
+    <option value="">All</option>
+    <option value="Pending">Pending</option>
+    <option value="Done">Done</option>
+</select>
+
+<button onclick="generateReport()">Generate Report</button>
+
+<script>
+    function generateReport() {
+        var status = document.getElementById("status").value;
+        window.open('/Todo/GetReport?status=' + status);
+    }
+</script>
