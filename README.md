@@ -135,6 +135,10 @@ PDF Report Generated
 
 * <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/63583ea3-015c-46ce-b76c-00c6483ebee4" />
 
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e37b0abc-671d-4431-8670-d1da55424c19" />
+
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/904e6f0a-b7e1-46e9-ae35-a3d7499a7610" />
+
 
 ---
 
