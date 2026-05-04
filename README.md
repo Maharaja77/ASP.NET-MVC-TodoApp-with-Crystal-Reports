@@ -133,6 +133,9 @@ PDF Report Generated
 * Generates PDF report of tasks
 * Supports filtering (Pending / Done)
 
+* <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/63583ea3-015c-46ce-b76c-00c6483ebee4" />
+
+
 ---
 
 ## ❗ Important Notes
